@@ -1,0 +1,37 @@
+#main{
+    border: 1px solid red;
+    padding: 20px;
+    background-color: aliceblue;
+    position: relative;
+}
+#mysec{
+    width: 100%;
+    height: 150px;
+    background-color: antiquewhite;
+}
+button{
+    background-color: blueviolet;
+    color: antiquewhite;
+    padding: 5px;
+    border-color: transparent;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    position: absolute;
+    bottom: 5px;
+    left: 35%;
+    right: 35%;
+}
+h3{
+    text-align: center;
+    font-family: 'courier New', Courier,monospace
+}
+#quote{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+@media (max-width: 750px){
+    body{
+        margin-left: 25%;
+        margin-right: 25%;
+    }
+}
